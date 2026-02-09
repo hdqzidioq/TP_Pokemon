@@ -8,6 +8,7 @@ function controleurPrincipal($action) {
     $lesActions["inscription"] = "inscription.php";
     $lesActions["accueil"] = "accueil.php";
     $lesActions["list"] = "pokemonList.php";
+    $lesActions["detail"] = "pokemonDetail.php";
 
     if (array_key_exists($action, $lesActions)) {
         return $lesActions[$action];

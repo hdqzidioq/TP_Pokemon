@@ -5,9 +5,7 @@
         <title><?php echo $titre ?></title>
         <style type="text/css">
             @import url("css/base.css");
-            @import url("css/form.css");
-            @import url("css/cgu.css");
-            @import url("css/corps.css");
+            @import url("css/detail.css");
         </style>
         <link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
     </head>
@@ -16,7 +14,6 @@
             <ul>
                 <li><a href="./?action=accueil">Accueil</a></li>
                 <li><a href="./?action=list">Pokemon List</a></li>
-                <li><a href="./?action=detail">Pokemon Detail</a></li>
                 
                 <?php
                     if (isLoggedOn() == true) {

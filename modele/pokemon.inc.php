@@ -6,6 +6,13 @@
     }
 
     function showOnePokemonById($id) {
+        $pokemons = getAllPokemons();
 
+        foreach ($pokemons as $pokemon) {
+            if (isset($pokemon['pokedex_id']) && $pokemon['pokedex_id'] == $id) {
+                return $pokemon;
+            }
+        }
+        return null;
     }
 ?>
