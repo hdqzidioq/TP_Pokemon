@@ -25,6 +25,7 @@
             </div>
         <?php } ?>
     </div>
+    <a href="index.php?action=aimer&id=<?=$poke["pokedex_id"]?>">gzqd</a>
     <div class="info">
         <h3>Informations :</h3>
         <p>Pokedex ID : <?=$poke["pokedex_id"]?></p>

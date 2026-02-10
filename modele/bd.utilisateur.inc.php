@@ -37,6 +37,21 @@ function getUtilisateurByUsername($username) {
     return $resultat;
 }
 
+function getIdByUsername ($username) {
+        try {
+            $cnx = connexionPDO();
+            $req = $cnx->prepare("select id from user where username=:username");
+            $req->bindValue(':username', $username, PDO::PARAM_STR);
+            $req->execute();
+            
+            $resultat = $req->fetch(PDO::FETCH_ASSOC);
+        } catch (PDOException $e) {
+            print "Erreur !: " . $e->getMessage();
+            die();
+        }
+        return $resultat;
+}
+
 function addUtilisateur($username, $password) {
     try {
         $cnx = connexionPDO();
