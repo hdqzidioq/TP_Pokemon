@@ -6,6 +6,7 @@
         <style type="text/css">
             @import url("css/base.css");
             @import url("css/detail.css");
+            @import url("css/list.css");
         </style>
         <link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
     </head>
@@ -13,7 +14,7 @@
     <nav>
             <ul>
                 <li><a href="./?action=accueil">Accueil</a></li>
-                <li><a href="./?action=list">Pokemon List</a></li>
+                <li><a href="./?action=list">Pokedex</a></li>
                 
                 <?php
                     if (isLoggedOn() == true) {
